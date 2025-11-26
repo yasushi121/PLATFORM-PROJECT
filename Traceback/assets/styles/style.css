@@ -1,0 +1,109 @@
+
+@import "button.css";
+@import "card.css";
+
+@import "navbar.css";
+@import "hero-banner.css";
+@import "services.css";
+@import "contact.css";
+@import "submission.css";
+@import "LnF.css";
+@import "about.css";
+@import url('postitem.css');
+
+#post-item {
+  min-height: 100vh;
+  background: #f5f6fa;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 120px 20px 60px;
+}
+
+.post-box {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 30px 36px; 
+  max-width: 520px; 
+  width: 100%;
+  text-align: center;
+}
+
+.post-box h1 {
+  font-size: 26px;
+  color: #0078ff;
+  margin-bottom: 6px; 
+}
+
+.post-box p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 20px; 
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 12px; 
+  gap: 4px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  width: 100%;
+  height: 38px;
+}
+
+.form-group textarea {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 14px;
+  width: 100%;
+  height: 80px;
+  resize: none;
+}
+
+.form-group input[type="file"] {
+  background-color: #fafafa;
+  border: 1px dashed #ccc;
+  padding: 6px;
+  height: auto;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .post-box {
+    padding: 24px;
+    max-width: 90%;
+  }
+
+  #post-item {
+    padding-top: 100px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}

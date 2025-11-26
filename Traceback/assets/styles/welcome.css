@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #42a5f5, #90caf9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signin-card {
+  background: #fff;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+  padding: 50px 40px;
+  width: 400px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.signin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.logo-box {
+  margin-bottom: 25px;
+}
+
+.logo {
+  width: 290px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+}
+
+h2 {
+  color: #1565c0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1.8px solid #ccc;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 6px rgba(66, 165, 245, 0.3);
+}
+
+.btn {
+  width: 100%;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 25px;
+  padding: 13px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: #42a5f5;
+  color: white;
+  border: none;
+  box-shadow: 0 6px 15px rgba(66, 165, 245, 0.3);
+}
+
+.btn.primary:hover {
+  background: #1e88e5;
+  box-shadow: 0 6px 18px rgba(30, 136, 229, 0.4);
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 2px solid #42a5f5;
+  color: #42a5f5;
+}
+
+.btn.secondary:hover {
+  background: #42a5f5;
+  color: white;
+}
+
+.forgot {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #1e88e5;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+.success-message {
+  display: none;
+  text-align: center;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.check {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+.success-message h3 {
+  color: #2e7d32;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.success-message p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 500px) {
+  .signin-card {
+    width: 90%;
+    padding: 40px 25px;
+  }
+
+  .logo {
+    width: 160px;
+    height: 160px;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+}

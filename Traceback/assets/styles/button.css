@@ -1,0 +1,72 @@
+
+
+.btn {
+  background: linear-gradient(135deg, #0078ff, #00c6ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: fit-content;
+  align-self: center;
+  box-shadow: 0 4px 10px rgba(0, 120, 255, 0.2);
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #005ecc, #00a3e0);
+  box-shadow: 0 6px 14px rgba(0, 120, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 6px rgba(0, 120, 255, 0.2);
+}
+
+.primary-button:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 6px rgba(0, 120, 255, 0.2);
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #0078ff, #00c6ff);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 0 auto;
+  text-decoration: none;
+}
+
+.primary-button:hover {
+  background: linear-gradient(135deg, #005ecc, #00a3e0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 120, 255, 0.4);
+}
+
+
+
+.primary-button:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 6px rgba(0, 120, 255, 0.2);
+}
+
+
+.logout {
+  background-color: #e63946;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}

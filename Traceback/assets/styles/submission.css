@@ -1,0 +1,16 @@
+#submission {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+#submission h1 {
+  font-size: 38px;
+}
+
+#submission a {
+  text-decoration: none;
+}
